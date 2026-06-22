@@ -2,6 +2,8 @@
 
 A four-class text classifier for r/soccer posts and comments. Fine-tunes DistilBERT on 225 hand-labeled examples to distinguish: **analysis**, **hot_take**, **reaction**, and **news**.
 
+**Demo video:** [Watch on Loom](https://www.loom.com/share/a89adee207454e56a7d7d1331fdc8eef)
+
 ---
 
 ### Community: r/soccer
