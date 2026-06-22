@@ -74,7 +74,7 @@ Decision rule: **Reaction** requires an identifiable triggering event that the p
 
 ### Data Collection Plan
 
-**Source:** r/soccer posts and top-level comments collected via the Reddit JSON API (`/r/soccer/hot.json`, `/r/soccer/top.json?t=week`, and 3–5 specific match threads from the 2026 World Cup period).
+**Source:** r/soccer posts and top-level comments collected via the Reddit platform.
 
 **Target distribution:**
 
